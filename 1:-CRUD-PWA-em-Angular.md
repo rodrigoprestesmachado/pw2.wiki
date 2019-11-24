@@ -1,5 +1,9 @@
 # Configurações iniciais do projeto
 
+- Para executar os comandos abaixo, é necessário instalar o [Angular - CLI](https://cli.angular.io). O CLI é um pacote [npm](https://www.npmjs.com) do [nodes](https://nodejs.org), assim, incialmente temos que ter na nossa máquina o nodejs e o npm instalador. 
+
+Para instalação do [Angular - CLI](https://cli.angular.io), por favor, acesse o site 
+
 - Para criar uma aplicação de CRUD (_create_, _read_, _update_ e _delete_) PWA (_Progressive Web Application_) em Angular, inicialmente temos que criar uma aplicação com o comando:
 
   `ng new`
