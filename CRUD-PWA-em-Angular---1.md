@@ -1,6 +1,5 @@
 # Configurações iniciais do projeto
 
-
 - Para criar uma aplicação de CRUD (_create_, _read_, _update_ e _delete_) PWA (_Progressive Web Application_) em Angular, inicialmente temos que criar uma aplicação com o comando:
 
   `ng new`
